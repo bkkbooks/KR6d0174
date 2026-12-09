@@ -8,7 +8,7 @@ body:
   hash: sha256:8f1d8ed2d33a9533777d68162d9d0eec9198dbcd2a7277e2f3fdd3efa1f1f50f
   markers:
   - {type: 'cbeta:juan-start', offset: 0, content: 天台四教儀註彙補輔宏記卷一之上, id: KR6d0174_X_1a-juan-start, juan_n: 1a, jhead: 天台四教儀註彙補輔宏記卷一之上}
-  - {type: 其他, offset: 48, content: 天台四教儀註彙補輔宏記, id: KR6d0174_X_1a-mulu-1, level: '1'}
+  - {type: 'cbeta:mulu', offset: 48, content: 天台四教儀註彙補輔宏記, id: KR6d0174_X_1a-mulu-1, level: '1', mulu_type: 其他}
   - {type: 'cbeta:juan-end', offset: 12987, content: 天台四教儀註彚補輔宏記卷一之上, id: KR6d0174_X_1a-juan-end, juan_n: 1a, jhead: 天台四教儀註彚補輔宏記卷一之上}
 metadata:
   title: 四教儀註彙補輔宏記
@@ -18,4 +18,4 @@ metadata:
     repository: cbeta
     path: /home/chris/src/xml-p5/X/X57/X57n0980.xml
     old_id: X57n0980
-hash: sha256:addbe1b00e6536a90821defa84fa2fc12ed0332e25b9dc143d2a45a4c02119ad
+hash: sha256:95bda27a0191f0b86859d1abc879ea4a2cd2dbec86246bfc4c348704b6ae22e0
